@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>İvme gizlilik ve destek</title>
+<meta name="claude:search" content="İvme ağırlık takip uygulamasının gizlilik politikası ve destek sayfası, Türkçe ve İngilizce. Uygulamanın hangi verileri tuttuğunu, verilerin sadece telefonda saklandığını, aboneliklerin nasıl işlediğini ve iletişim adresini anlatır. Privacy policy and support page for a workout tracker app.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE work, a document to read
+   IDEA the app's own look: dark/light surface, orange accent, the icon's curve as the mark
+   PICTURE a summary panel with the three facts that matter (on-device only, no account, no tracking)
+   COLOUR ground white / #111214, ink, accent #FF6B1A
+   TYPE Inter 800 + Inter
+   LAYOUT one readable column, language switch top right, summary first */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111214);--ink:light-dark(#141414,#F2F2F0);--mute:light-dark(#55554f,#a3a39e);--card:light-dark(#FFF3EB,#1d1a18);--line:light-dark(#ececE6,#2a2b2f);--acc:#FF6B1A;--accink:light-dark(#C2410C,#FF8A3D)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:760px;margin:auto;padding:clamp(24px,5vw,56px) max(5vw,16px) 64px}
+header{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:20px}
+.brand svg{width:44px;height:44px;border-radius:22.5%}
+.sw{display:flex;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.sw button{font:600 15px Inter,sans-serif;padding:10px 16px;min-height:44px;border:0;background:transparent;color:var(--ink);cursor:pointer}
+.sw button[aria-pressed=true]{background:var(--acc);color:#fff}
+h1{font-size:clamp(32px,6vw,44px);line-height:1.08;letter-spacing:-.02em;margin:32px 0 8px}
+.date{color:var(--mute);margin:0 0 24px}
+.sum{background:var(--card);border-radius:18px;padding:20px 22px;display:grid;gap:14px}
+.sum div{display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px;align-items:start}
+.sum i{font-style:normal;color:var(--accink);font-weight:800;font-size:20px;line-height:1.3}
+h2{font-size:21px;margin:36px 0 8px;letter-spacing:-.01em}
+p,li{max-width:66ch}
+ul{padding-left:20px}
+a{color:var(--accink)}
+.mail{font-weight:600;overflow-wrap:anywhere}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);color:var(--mute);font-size:14px}
+[lang-block]{display:none}[lang-block].on{display:block}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<div class="brand"><svg viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" fill="#FF6B1A"/><path d="M20 76 C 46 74, 64 60, 78 24" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round"/><circle cx="78" cy="24" r="8.5" fill="#fff"/></svg>İvme</div>
+<div class="sw" role="group" aria-label="Dil / Language"><button id="b-tr" data-l="tr" aria-pressed="true">Türkçe</button><button id="b-en" data-l="en" aria-pressed="false">English</button></div>
+</header>
+
+<section lang-block="tr" class="on" lang="tr">
+<h1>Gizlilik ve destek</h1>
+<p class="date">Yürürlük tarihi: 8 Aralık 2026</p>
+<div class="sum">
+<div><i>✓</i><span><b>Antrenman verilerin sadece telefonunda durur.</b> Bizim bir sunucumuz yok, verilerini göremeyiz.</span></div>
+<div><i>✓</i><span><b>Hesap açman gerekmez.</b> Ad, e-posta ya da telefon numarası istemeyiz.</span></div>
+<div><i>✓</i><span><b>Reklam ve takip yok.</b> Analiz ya da reklam aracı kullanmayız.</span></div>
+</div>
+
+<h2>Uygulamanın sakladığı bilgiler</h2>
+<p>İvme, uygulamayı kullanırken girdiğin bilgileri yalnızca cihazının kendi depolama alanına kaydeder:</p>
+<ul>
+<li>Antrenman programların, günlerin ve hareketlerin</li>
+<li>Set, tekrar ve ağırlık kayıtların, antrenman geçmişin</li>
+<li>Kendi eklediğin hareketler</li>
+<li>Ayarların: tema, dil, birim (kg/lb), varsayılan tekrar aralığı ve artış miktarı</li>
+</ul>
+<p>Bu bilgiler bize ya da başka birine gönderilmez. Uygulamayı silersen telefondaki tüm veriler de silinir. Ayarlar ekranından verileri sıfırlayabilirsin.</p>
+
+<h2>Abonelik ve ödemeler</h2>
+<p>İvme deneme süresinden sonra yıllık abonelikle kullanılır. Ödemeleri Apple (App Store) ya da Google (Google Play) alır ve işler. Kart bilgilerin bize hiç ulaşmaz. Aboneliğin geçerli olup olmadığını uygulama mağazanın sağladığı bilgiyle kontrol eder. Bu işlemler Apple'ın ve Google'ın kendi gizlilik politikalarına tabidir.</p>
+<p>Aboneliğini telefonunun ayarlarından (iPhone'da Ayarlar &gt; adın &gt; Abonelikler, Android'de Google Play &gt; Ödemeler ve abonelikler) istediğin zaman iptal edebilirsin.</p>
+
+<h2>Çocuklar</h2>
+<p>İvme 13 yaşından küçük çocuklara yönelik değildir ve kimseden kişisel bilgi toplamaz.</p>
+
+<h2>Hakların</h2>
+<p>Hakkında hiçbir kişisel veri tutmadığımız için silinecek ya da sana iletilecek bir kaydımız yoktur. Tüm veriler kendi cihazında ve senin kontrolündedir. KVKK ya da GDPR kapsamında bir sorun olursa bize yazabilirsin.</p>
+
+<h2>Değişiklikler</h2>
+<p>Uygulamaya veri işleyen yeni bir özellik eklersek (örneğin bulut yedekleme) bu sayfayı güncelleriz ve yürürlük tarihini değiştiririz.</p>
+
+<h2>Destek ve iletişim</h2>
+<p>Soru, öneri ya da sorun bildirmek için: <a class="mail" href="mailto:ivmeapp.destek@gmail.com">ivmeapp.destek@gmail.com</a></p>
+</section>
+
+<section lang-block="en" lang="en">
+<h1>Privacy and support</h1>
+<p class="date">Effective date: December 8, 2026</p>
+<div class="sum">
+<div><i>✓</i><span><b>Your workout data stays on your phone.</b> We have no server and cannot see your data.</span></div>
+<div><i>✓</i><span><b>No account needed.</b> We never ask for your name, email or phone number.</span></div>
+<div><i>✓</i><span><b>No ads, no tracking.</b> We use no analytics or advertising tools.</span></div>
+</div>
+
+<h2>What the app stores</h2>
+<p>Ivme saves what you enter only in your device's own storage:</p>
+<ul>
+<li>Your programs, days and exercises</li>
+<li>Your sets, reps, weights and workout history</li>
+<li>Exercises you add yourself</li>
+<li>Your settings: theme, language, unit (kg/lb), default rep range and weight step</li>
+</ul>
+<p>None of this is sent to us or anyone else. Deleting the app deletes all of its data from your phone. You can also reset the data from the Settings screen.</p>
+
+<h2>Subscriptions and payments</h2>
+<p>After a free trial, Ivme is used with a yearly subscription. Payments are taken and processed by Apple (App Store) or Google (Google Play); your card details never reach us. The app checks whether your subscription is active using information the store provides. These steps are covered by Apple's and Google's own privacy policies.</p>
+<p>You can cancel any time in your phone's settings (iPhone: Settings &gt; your name &gt; Subscriptions; Android: Google Play &gt; Payments &amp; subscriptions).</p>
+
+<h2>Children</h2>
+<p>Ivme is not directed at children under 13 and collects no personal information from anyone.</p>
+
+<h2>Your rights</h2>
+<p>We hold no personal data about you, so there is nothing for us to delete or send you. All data stays on your device, under your control. If you have a question under GDPR or similar laws, write to us.</p>
+
+<h2>Changes</h2>
+<p>If we add a feature that handles data (for example cloud backup), we will update this page and its effective date.</p>
+
+<h2>Support and contact</h2>
+<p>Questions, ideas or problems: <a class="mail" href="mailto:ivmeapp.destek@gmail.com">ivmeapp.destek@gmail.com</a></p>
+</section>
+
+<footer>İvme · Ağırlık Takibi / Progressive Overload</footer>
+</div>
+<script>
+{
+const set=l=>{document.querySelectorAll('[lang-block]').forEach(s=>s.classList.toggle('on',s.getAttribute('lang-block')===l));document.querySelectorAll('.sw button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.l===l)));document.documentElement.lang=l};
+document.querySelectorAll('.sw button').forEach(b=>b.addEventListener('click',()=>set(b.dataset.l)));
+const q=new URLSearchParams(location.search).get('lang');
+set(q==='en'||q==='tr'?q:((navigator.language||'tr').toLowerCase().startsWith('tr')?'tr':'en'));
+}
+</script>
+</body>
+</html>
